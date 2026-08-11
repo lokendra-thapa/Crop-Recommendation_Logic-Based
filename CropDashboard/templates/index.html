@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="#">Crop Dashboard 🌱</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('add_crop') }}">Add Crop Requirements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('add_farm') }}">Add Farm Data</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('view_data') }}">View All Data</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="container mt-5">
+        <h2 class="text-center text-success">Welcome to the Crop Agronomic Data Stataion</h2>
+        <p class="text-center text-muted">Manage crop requirements, farm data, and view recommendations efficiently.</p>
+
+        <div class="row mt-4">
+            <!-- Add Crop Requirements -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Add Crop Requirements</h5>
+                        <p class="card-text">Define nutrient, temperature, and water requirements for different crops.</p>
+                        <a href="{{ url_for('add_crop') }}" class="btn btn-success">Go to Form</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Farm Data -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Add Farm Data</h5>
+                        <p class="card-text">Enter soil nutrient levels, temperature, pH, and water availability.</p>
+                        <a href="{{ url_for('add_farm') }}" class="btn btn-success">Go to Form</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Data -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">View All Data</h5>
+                        <p class="card-text">Check existing crop suitability and farm data records.</p>
+                        <a href="{{ url_for('view_data') }}" class="btn btn-success">View Data</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

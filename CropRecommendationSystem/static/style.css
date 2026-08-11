@@ -1,0 +1,93 @@
+/* General styles */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Centered container with modern styling */
+.container {
+    width: 50%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* Grid layout for form */
+.form-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    color: #333;
+    display: block;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s ease-in-out;
+}
+
+/* Input hover effect */
+input:focus {
+    border-color: #007bff;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #45a049;
+}
+
+/* Secondary button styles */
+.btn-secondary {
+    background: #ccc;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background: #b3b3b3;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        width: 80%;
+    }
+    
+    .form-group {
+        grid-template-columns: 1fr; /* Stack inputs in single column for small screens */
+    }
+}

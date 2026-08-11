@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Crop Requirements</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="#">Crop Dashboard 🌱</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="{{ url_for('add_crop') }}">Add Crop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('add_farm') }}">Add Farm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('view_data') }}">View Data</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-5">
+        <div class="card shadow-lg p-4">
+            <h2 class="text-center text-success mb-4">🌾 Add Crop Requirements</h2>
+
+            <form method="POST">
+                <div class="row">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Crop Name:</label>
+                        <input type="text" class="form-control" name="crop_name" placeholder="Enter crop name..." required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Min Nitrogen:</label>
+                        <input type="number" class="form-control" name="min_n" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Max Nitrogen:</label>
+                        <input type="number" class="form-control" name="max_n" required>
+                    </div>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Min Phosphorus:</label>
+                        <input type="number" class="form-control" name="min_p" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Max Phosphorus:</label>
+                        <input type="number" class="form-control" name="max_p" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Min Potassium:</label>
+                        <input type="number" class="form-control" name="min_k" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Max Potassium:</label>
+                        <input type="number" class="form-control" name="max_k" required>
+                    </div>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Max Temp(°C):</label>
+                        <input type="number" class="form-control" name="min_temp" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Min Temp(°C):</label>
+                        <input type="number" class="form-control" name="max_temp" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Min pH:</label>
+                        <input type="number" step="0.1" class="form-control" name="min_ph" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Max pH:</label>
+                        <input type="number" step="0.1" class="form-control" name="max_ph" required>
+                    </div>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Min Water Requirement (mm):</label>
+                        <input type="number" class="form-control" name="min_water" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Max Water Requirement (mm):</label>
+                        <input type="number" class="form-control" name="max_water" required>
+                    </div>
+                </div>
+
+                <!-- Submit & Reset Buttons -->
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn btn-success btn-lg">✅ Submit</button>
+                    <button type="reset" class="btn btn-secondary btn-lg">🔄 Reset</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript for Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
